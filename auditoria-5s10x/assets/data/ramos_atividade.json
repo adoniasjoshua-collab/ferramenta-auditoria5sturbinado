@@ -1,0 +1,62 @@
+﻿[
+    {
+        "descricao":  "Extração e beneficiamento",
+        "nome":  "Mineração",
+        "id":  "mineracao"
+    },
+    {
+        "descricao":  "Obras e canteiros",
+        "nome":  "Construção civil",
+        "id":  "construcao"
+    },
+    {
+        "descricao":  "Linha de montagem e manufatura",
+        "nome":  "Montagem industrial",
+        "id":  "montagem"
+    },
+    {
+        "descricao":  "Centros de serviço e manutenção",
+        "nome":  "Oficina e manutenção",
+        "id":  "oficina"
+    },
+    {
+        "descricao":  "Varejo, logística e lojas físicas",
+        "nome":  "Comércio",
+        "id":  "comercio"
+    },
+    {
+        "descricao":  "Unidades assistenciais e clínicas",
+        "nome":  "Saúde e hospitais",
+        "id":  "hospital"
+    },
+    {
+        "descricao":  "Instituições de ensino",
+        "nome":  "Educação",
+        "id":  "educacao"
+    },
+    {
+        "descricao":  "Ambientes administrativos",
+        "nome":  "Escritório",
+        "id":  "escritorio"
+    },
+    {
+        "descricao":  "Fazendas, silos e cooperativas",
+        "nome":  "Agronegócio",
+        "id":  "agro"
+    },
+    {
+        "descricao":  "Geração, transmissão e distribuição",
+        "nome":  "Energia",
+        "id":  "energia"
+    },
+    {
+        "descricao":  "Indústrias e serviços alimentícios",
+        "nome":  "Alimentação",
+        "id":  "alimentacao"
+    },
+    {
+        "descricao":  "Templos, auditorios e areas comunitarias",
+        "nome":  "Igreijas",
+        "id":  "igreijas"
+    }
+]
